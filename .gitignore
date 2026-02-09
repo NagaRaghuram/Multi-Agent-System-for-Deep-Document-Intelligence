@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.env
+.venv/
+*.log
+
+# Editor
+.vscode/
+.idea/
+
+# Deep Doc Intel Autogen - Vendored Libs
+deep-doc-intel-autogen/libs/
+deep-doc-intel-autogen/pydantic/
+deep-doc-intel-autogen/pydantic_core/
+deep-doc-intel-autogen/annotated_types/
+deep-doc-intel-autogen/dotenv/
+deep-doc-intel-autogen/typing_extensions.py
+deep-doc-intel-autogen/.cache/
+
+# Output
+*/output/

@@ -1,0 +1,19 @@
+MEETING MINUTES: PROJECT APOLLO KICKOFF
+Date: October 27, 2023
+Attendees: Alice (PM), Bob (Dev), Charlie (Design)
+
+1. Introduction
+Alice opened the meeting to discuss the new CRM migration (Project Apollo). The goal is to replace the legacy system by Q2 2024.
+
+2. Key Constraints
+Bob noted that the current API is deprecated and must be replaced strictly by Jan 15th. This is a hard technical constraint.
+Budget is capped at $50k for external vendors.
+
+3. Action Items
+- Alice: Finalize the requirements doc by next Friday.
+- Bob: Audit the legacy database for migration risks. (No deadline specified, implied asap).
+- Charlie needs to mock up the new dashboard. He should sync with Bob on data availability.
+
+4. Risks
+Bob mentioned that if the API deprecation happens before we migrate, the service will go down. 
+There is also a risk that the vendor selection process takes too long.

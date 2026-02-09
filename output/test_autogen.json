@@ -1,0 +1,19 @@
+[
+  {
+    "chunk_id": 0,
+    "analyses": [
+      {
+        "agent": "Summary_Agent",
+        "content": "**Summary of Text Chunk**  \n**Intent**: Recruit a Software Engineer (professional who designs/develops/maintains software) for TechCorp, emphasizing urgency due to an imminent deadline.  \n\n**Key Decisions**:  \n1. **Skill Requirements**: Explicitly mandates Python and Java proficiency.  \n2. **Temporal Constraint**: Sets a hard deadline aligned with the shared temporal context (\"tomorrow\").  \n\n**Constraints**:  \n- **Time Sensitivity**: Deadline creates urgency for candidate applications.  \n- **Technical Scope**: Limits eligibility to candidates with dual expertise in Python and Java.  \n\n**Contextual Notes**:  \n- Primary entity \"TechCorp\" (Company) and role \"Software Engineer\" resolved via Shared Memory.  \n- \"Deadline\" temporal value derived from Shared Memory\u2019s `temporal_context.date`.  \n- Glossary definitions applied to clarify role intent."
+      },
+      {
+        "agent": "Action_Agent",
+        "content": "\n\n```json\n[\n  {\n    \"description\": \"Recruit a Software Engineer (proficient in Python and Java) for TechCorp\",\n    \"owner\": \"TechCorp\",\n    \"deadline\": \"tomorrow\",\n    \"dependencies\": []\n  }\n]\n```"
+      },
+      {
+        "agent": "Risk_Agent",
+        "content": ""
+      }
+    ]
+  }
+]
